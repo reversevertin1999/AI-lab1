@@ -28,7 +28,7 @@ def main():
         # 可选：每 500 步打印一次进度
         if steps % 500 == 0:
             print(f"Step {steps}...")
-    '''
+
     # 持续单步直到解决或失败
     while True:
         res = solver.solve_step(callback=progress_cb)
@@ -41,7 +41,7 @@ def main():
             print("No solution exists!")
             break
     print("\n")
-    '''    
+  
     while True:
         res = mysolver.solve_step(callback=progress_cb)
         if res["status"] == "solved":
